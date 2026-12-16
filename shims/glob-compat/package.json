@@ -1,0 +1,8 @@
+{
+  "name": "glob",
+  "version": "15.0.5",
+  "description": "glob@7-style callback/sync API shim over glob@15 (for gatsby 5 CJS interop)",
+  "main": "index.js",
+  "license": "ISC",
+  "dependencies": { "glob-real": "npm:glob@15.0.5" }
+}
