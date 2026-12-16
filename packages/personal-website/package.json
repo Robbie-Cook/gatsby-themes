@@ -15,19 +15,20 @@
   },
   "dependencies": {
     "@robbie-cook/gatsby-theme-cara": "^1.0.14",
-    "eslint-config-airbnb": "^18.0.1",
-    "gatsby": "^2.13.72",
-    "gatsby-plugin-google-analytics": "^2.1.8",
-    "gatsby-plugin-manifest": "^2.2.6",
-    "gatsby-plugin-netlify": "^2.1.6",
-    "gatsby-plugin-offline": "^2.2.7",
-    "gatsby-plugin-sharp": "^2.3.10",
-    "gatsby-transformer-sharp": "^2.3.9",
-    "react": "^16.9.0",
-    "react-dom": "^16.9.0"
+    "eslint-config-airbnb": "^19.0.4",
+    "gatsby": "^5.16.1",
+    "gatsby-plugin-google-analytics": "^5.16.0",
+    "gatsby-plugin-manifest": "^5.16.0",
+    "gatsby-plugin-netlify": "^5.1.1",
+    "gatsby-plugin-offline": "^6.16.0",
+    "gatsby-plugin-sharp": "^5.16.0",
+    "gatsby-transformer-sharp": "^5.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "dotenv": "^16.4.5"
   },
   "devDependencies": {
-    "cross-env": "^5.2.0"
+    "cross-env": "^10.1.0"
   },
   "gitHead": "19b3f03dcb8909fe16f27d1aafd4e6d3c893b0d5"
 }

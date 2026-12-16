@@ -20,7 +20,6 @@ module.exports = ({ basePath = `/` }) => ({
     },
     `gatsby-plugin-mdx`,
     `gatsby-plugin-react-helmet`,
-    `gatsby-plugin-typescript`,
     `gatsby-plugin-emotion`,
     `gatsby-plugin-theme-ui`,
   ],
